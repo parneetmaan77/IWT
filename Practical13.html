@@ -1,0 +1,39 @@
+<!--Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cafe Menu</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff8f0; margin: 20px; }
+    h1 { text-align: center; color: #7c2d12; }
+    .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      align-items: stretch;
+      gap: 20px;
+    }
+    .item {
+      flex: 1 1 220px;
+      max-width: 300px;
+      padding: 16px;
+      background: white;
+      border: 1px solid #e8b99a;
+      border-radius: 8px;
+    }
+    .price { color: #b45309; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Campus Cafe Menu</h1>
+  <main class="menu">
+    <article class="item"><h2>Paneer Wrap</h2><p>Grilled paneer with mint chutney.</p><p class="price">₹120</p></article>
+    <article class="item"><h2>Cold Coffee</h2><p>Chilled coffee drink.</p><p class="price">₹95</p></article>
+    <article class="item"><h2>Veg Burger</h2><p>Vegetable patty with fresh salad.</p><p class="price">₹110</p></article>
+  </main>
+</body>
+</html>
