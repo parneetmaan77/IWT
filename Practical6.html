@@ -1,0 +1,124 @@
+<!-- To enhance the student registration form using required fields, input patterns, minimum and maximum lengths, email validation, and other suitable attributes   -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+
+<body bgcolor="#EAF6FF" text="#243447">
+    <header align="center" bgcolor="#D6ECFF">
+        <font color="#123B66">
+            <h1>Student Registration Form</h1>
+            <h3>Welcome! Complete the form below to begin your registration.</h3>
+        </font>
+        <p><font color="#416B8E">Start your journey toward learning, discovery, and new opportunities.</font></p>
+        <hr color="#3686B5">
+    </header>
+
+    <main>
+        <section>
+            <font color="#174A6E">
+                <h2>Welcome to Our University</h2>
+            </font>
+            <p>Our university offers a supportive learning environment where students can develop their knowledge, discover their interests, and prepare for future careers. We encourage students to take part in academic, cultural, and extracurricular activities.</p>
+            <p>Please complete every required field with accurate information.</p>
+        </section>
+
+        <hr color="#3686B5">
+
+        <form action="#" method="post" autocomplete="on">
+            <img align="right" src="7.png"alt=form width="500" height="200">
+            <legend><font color="#174A6E"><strong>Personal Information</strong></font></legend>
+                <p>
+                    <label for="full-name">Full name:</label><br>
+                    <input type="text" id="full-name" name="full_name"
+                           autocomplete="name" required minlength="2" maxlength="80"
+                           pattern="[A-Za-z][A-Za-z '\-]{1,79}"
+                           title="Enter 2 to 80 characters using letters, spaces, apostrophes, or hyphens.">
+                </p>
+                <p>
+                    <label for="email">Email address:</label><br>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required maxlength="254">
+                </p>
+                <p>
+                    <label for="phone">Phone number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           autocomplete="tel" required inputmode="tel"
+                           minlength="7" maxlength="20""
+                           title="Enter 7 to 20 characters using digits, spaces, +, parentheses, periods, or hyphens.">
+                </p>
+                <p>
+                    <label for="dob">Date of birth:</label><br>
+                    <input type="date" id="dob" name="date_of_birth"
+                           autocomplete="bday" required min="1900-01-01">
+                </p>
+                    <legend><font color="#7B3F8C">Gender (optional)</font></legend>
+                    <input type="radio" id="gender-female" name="gender" value="female">
+                    <label for="gender-female">Female</label>
+
+                    <input type="radio" id="gender-male" name="gender" value="male">
+                    <label for="gender-male">Male</label>
+
+                    <input type="radio" id="gender-self-describe" name="gender" value="self_describe">
+                    <label for="gender-self-describe">Prefer to self-describe</label>
+
+                    <input type="radio" id="gender-no-answer" name="gender" value="no_answer">
+                    <label for="gender-no-answer">Prefer not to say</label>
+                <legend><font color="#174A6E"><strong>Interests and Course</strong></font></legend>
+
+                <p><font color="#39734D">Select any interests that apply (optional):</font></p>
+                <input type="checkbox" id="interest-sports" name="interests[]" value="sports">
+                <label for="interest-sports">Sports</label>
+
+                <input type="checkbox" id="interest-music" name="interests[]" value="music">
+                <label for="interest-music">Music</label>
+
+                <input type="checkbox" id="interest-arts" name="interests[]" value="arts">
+                <label for="interest-arts">Arts and culture</label>
+
+                <input type="checkbox" id="interest-technology" name="interests[]" value="technology">
+                <label for="interest-technology">Technology</label>
+
+                <p>
+                    <label for="course">Select a course:</label><br>
+                    <select id="course" name="course" required>
+                        <option value="" selected disabled>Choose a course</option>
+                        <option value="BCA">BCA</option>
+                        <option value="BSc">B.Sc.</option>
+                        <option value="BTech">B.Tech</option>
+                    </select>
+                </p>
+                 <img align="right" src="7ka2.jpg"alt=form width="300" height="170">
+
+                <p>
+                    <label for="address">Home address:</label><br>
+                    <textarea id="address" name="address" autocomplete="street-address"
+                              required minlength="10" maxlength="180" rows="4" cols="40"
+                              placeholder="Street, city, state/province, postal code"></textarea>
+                </p>
+
+            <p>
+                <input type="checkbox" id="confirm-information"
+                       name="confirm_information" value="yes" required>
+                <label for="confirm-information">
+                    I confirm that the information provided is accurate.
+                </label>
+            </p>
+
+            <p>
+                <button type="submit">Register</font></button>
+                <button type="reset">Clear Form</font></button>
+            </p>
+        </form>
+
+        <hr color="#3686B5">
+    </main>
+
+    <footer align="center" bgcolor="#D6ECFF">
+        <p><font color="#123B66">Thank you for choosing our university!</font></p>
+    </footer>
+</body>
+</html>
