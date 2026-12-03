@@ -1,0 +1,29 @@
+<!--Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Effects Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 30px; }
+    .card {
+      display: inline-block; padding: 25px; margin: 20px;
+      background: #e8f1ff; border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover { transform: translateY(-8px) scale(1.03); box-shadow: 0 8px 18px #999; }
+    button { padding: 12px 20px; transition: background 0.3s; }
+    button:hover { background: #174a6e; color: white; }
+    .moving { width: 70px; height: 70px; background: #c8102e; margin: 25px auto; animation: move 2s infinite alternate; }
+    @keyframes move { from { transform: translateX(-60px) rotate(0); } to { transform: translateX(60px) rotate(20deg); } }
+  </style>
+</head>
+<body>
+  <h1>CSS Transform, Transition and Animation</h1>
+  <div class="card"><h2>Hover over this card</h2><p>The card moves and grows slightly.</p></div>
+  <p><button type="button">Hover over button</button></p>
+  <div class="moving" aria-label="Animated square"></div>
+</body>
+</html>
