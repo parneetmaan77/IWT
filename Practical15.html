@@ -1,0 +1,27 @@
+<!--Develop a webpage using pseudo-classes and pseudo-elements. Use ::before and ::after to insert decorative or functional content without modifying HTML.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo Classes and Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 25px; }
+    a { color: #075985; text-decoration: none; }
+    a:hover { color: #c2410c; text-decoration: underline; } /* pseudo-class */
+    li:first-child { font-weight: bold; }
+    .notice::before { content: "Notice: "; color: #b91c1c; font-weight: bold; }
+    .notice::after { content: " ✓"; color: green; }
+    button:hover { background: #174a6e; color: white; }
+    button:focus { outline: 3px solid orange; }
+  </style>
+</head>
+<body>
+  <h1>Campus Notice Board</h1>
+  <p class="notice">The IWT practical submission schedule is available on the student portal.</p>
+  <ul><li>HTML practicals</li><li>CSS practicals</li><li>Bootstrap practicals</li></ul>
+  <p><a href="#resources">Open learning resources</a></p>
+  <button type="button">View Details</button>
+</body>
+</html>
