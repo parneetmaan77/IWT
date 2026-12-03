@@ -1,0 +1,28 @@
+<!--Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #263238; }
+    h1 { color: navy; }                 /* Element selector */
+    .card { background: #eef5ff; padding: 18px; } /* Class selector */
+    #student-name { color: darkred; }   /* ID selector */
+    input[type="email"] { border: 2px solid teal; } /* Attribute selector */
+    .card p { line-height: 1.6; }       /* Combined selector */
+    .card { font-family: Georgia, serif; } /* Inherited by children */
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <section class="card">
+    <h2 id="student-name">Parneet Kaur</h2>
+    <p>First-year BE Computer Science and Engineering student.</p>
+    <label for="email">Email:</label>
+    <input type="email" id="email" value="student@example.com">
+  </section>
+</body>
+</html>
