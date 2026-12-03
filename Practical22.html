@@ -1,0 +1,32 @@
+<!-- Test a responsive college event webpage on different browsers and screen sizes, identify compatibility issues, and optimize images, CSS, and media resources to improve loading performance.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event - Responsive Test</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; }
+    header { background: #17365d; color: white; padding: 24px; text-align: center; }
+    main { max-width: 1000px; margin: auto; padding: 20px; }
+    .event { display: flex; gap: 20px; align-items: center; }
+    .event img { width: 40%; height: auto; object-fit: cover; }
+    @media (max-width: 650px) {
+      .event { flex-direction: column; align-items: stretch; }
+      .event img { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Annual College Tech Fest</h1><p>Innovation, learning and teamwork</p></header>
+  <main>
+    <section class="event">
+      <img src="https://api.hindustanuniv.ac.in/uploads/ARC_TECH_FEST_b1b152875a.jpg"
+ alt="Students participating in a college technology event" loading="lazy">
+      <div><h2>Event Highlights</h2><p>Join coding activities, project exhibitions, workshops and interactive sessions.</p></div>
+    </section>
+  </main>
+</body>
+</html>
